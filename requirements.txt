@@ -1,0 +1,7 @@
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-openai>=0.1.0
+supabase>=2.3.4
+pgvector
+python-dotenv>=1.0.1
+tiktoken>=0.7.0
